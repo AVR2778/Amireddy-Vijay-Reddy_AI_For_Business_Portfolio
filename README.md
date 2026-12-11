@@ -6,13 +6,13 @@ Applied AI for Business Learning Portfolio – Hands-On Projects
 
 ## Reflection
 
-Across this course, I gained hands-on experience applying core machine learning workflows from start to finish. Working through topics like Classification, Support Vector Machines, Decision Trees, Dimensionality Reduction, Artificial Neural Networks, and Natural Language Processing helped me see how different algorithms behave and when to choose one over another.
+Throughout this course, we have hands-on experience in implementing core machine learning workflows from end to end. The different algorithms, such as Classification, Support Vector Machines, Decision Trees, Dimensionality Reduction, Artificial Neural Networks, Natural Language Processing, etc., helped me understand their working and when to use each algorithm over the other.
 
-One of my biggest takeaways was how critical data preparation and model evaluation are before trusting any output. Cleaning raw datasets, handling missing values, scaling features, and testing models on unseen data showed me that getting code to run is only half the job—verifying real performance metrics is what proves a model is actually dependable.
+One of the biggest pieces of learning was that data preparation and model evaluation before accepting anything out of the system is of critical importance. When I started to clean the raw datasets and handled missing data, I was scaling features in the data and testing it on unseen data, I realized that just getting the code running is half the battle to proving that the model is actually reliable.
 
-Through these projects, I developed practical technical skills in Python, data preprocessing, feature scaling, model training, hyperparameter tuning, model evaluation, and data visualization. I also built stronger habits around troubleshooting code and interpreting results critically.
+These projects enabled me to gain hands-on experience with technical skills such as Python, data preprocessing, feature scaling, model training, hyperparameter optimization, model evaluation, and data visualization. I also gained more skills in critical interpretation of the results and troubleshooting the code.
 
-As a Facilities Engineer, these projects directly prepare me for real-world machine learning applications in building and critical infrastructure operations. Modern facilities generate constant streams of telemetry from HVAC chillers, power distribution systems, and BMS sensors. Applying the same structured ML workflow allows me to move beyond reactive troubleshooting toward predictive maintenance, early anomaly detection, and energy optimization—turning raw operational logs into reliable maintenance and reliability decisions.
+These projects directly connect to real world applications of machine learning in building and critical infrastructure operations as a Facilities Engineer. Today, telemetry is constantly being generated from HVAC chillers, power distribution systems and from BMS sensors. With the same structured ML workflow, I can shift from trouble-shooting to predicting maintenance and reliability events and detect anomalies early, and optimize energy use while transforming operational logs into a reliable basis for maintenance and reliability decisions.
 
 ## AI Statement
 
